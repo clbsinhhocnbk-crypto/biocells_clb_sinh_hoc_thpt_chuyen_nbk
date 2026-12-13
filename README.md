@@ -75,8 +75,13 @@
     <h2 id="lienhe" style="color:#D98236">
         5. Liên hệ
     </h2>
-    <p>Email: clbsinhhocnbk@gmail.com</p>
-    <p>Facebook: Biocells - CLB Sinh Học NBK</p>
+    <p>Email:<a href="https://accounts.google.com/SignOutOptions?hl=vi&continue=https://mail.google.com/mail&service=mail&ec=GBRAFw" target="_blank"> clbsinhhocnbk@gmail.com
+    </a> <br> 
+       Facebook: <a href="https://www.facebook.com/share/1MKYaDp2Ny/?mibextid=wwXIfr" target="_blank"> Truy cập Facebook
+    </a> <br>
+    Tiktok:<a href="https://www.tiktok.com/@biocells.clbsinhhoc.nbk?is_from_webapp=1&sender_device=p" target="_blank"> Truy cập Tiktok
+    </a>
+</p>
     <hr>
     <center>
         <p>Biocells - Sinh Học NBK</p>
